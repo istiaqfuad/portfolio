@@ -6,6 +6,7 @@ import Hero from "./components/sections/Hero";
 import About from "./components/sections/About";
 import SemanticSpace from "./components/sections/SemanticSpace";
 import Projects from "./components/sections/Projects";
+import Research from "./components/sections/Research";
 import Experience from "./components/sections/Experience";
 import Education from "./components/sections/Education";
 import Contact from "./components/sections/Contact";
@@ -27,6 +28,7 @@ export default function App() {
         <About />
         <SemanticSpace />
         <Projects />
+        <Research />
         <Experience />
         <Education />
         <Contact />

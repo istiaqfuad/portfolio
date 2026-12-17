@@ -82,6 +82,12 @@ export default function Hero() {
           See my work ↓
         </a>
         <a
+          href="#research"
+          className="inline-flex items-center gap-2 rounded-full border border-line-strong px-6 py-[0.85rem] font-mono text-[0.82rem] tracking-[0.04em] text-text transition-all duration-300 hover:-translate-y-0.5 hover:border-amber hover:text-amber"
+        >
+          Read my research
+        </a>
+        <a
           href="#contact"
           className="inline-flex items-center gap-2 rounded-full border border-line-strong px-6 py-[0.85rem] font-mono text-[0.82rem] tracking-[0.04em] text-text transition-all duration-300 hover:-translate-y-0.5 hover:border-teal hover:text-teal"
         >

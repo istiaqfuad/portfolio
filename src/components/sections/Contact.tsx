@@ -6,9 +6,9 @@ export default function Contact() {
   const telHref = `tel:${profile.phone.replace(/\s/g, "")}`;
 
   return (
-    <section id="contact" className="relative mx-auto max-w-[900px] px-5 pb-20 pt-28 text-center sm:px-8">
+    <section id="contact" className="relative mx-auto max-w-[900px] scroll-mt-24 px-5 pb-20 pt-28 text-center sm:px-8">
       <Reveal>
-        <Eyebrow centered>06 · Contact</Eyebrow>
+        <Eyebrow centered>07 · Contact</Eyebrow>
       </Reveal>
 
       <Reveal delay={0.05}>

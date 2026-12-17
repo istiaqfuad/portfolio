@@ -72,6 +72,27 @@ export interface Credential {
   href: string;
 }
 
+export type PublicationStatus = "under-review" | "accepted";
+
+export interface PublicationLink {
+  label: string;
+  href: string;
+}
+
+export interface Publication {
+  title: string;
+  authorship: string;
+  venue: string;
+  year: string;
+  status: PublicationStatus;
+  statusNote: string;
+  summary: string;
+  detail: string;
+  tags: string[];
+  links: PublicationLink[];
+  accent: string;
+}
+
 export type Domain = "nlp" | "web" | "core";
 
 export interface SpaceNode {
